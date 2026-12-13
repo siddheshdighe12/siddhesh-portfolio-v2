@@ -32,6 +32,10 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
   },
+  // Google Search Console verification — preserve in future updates
+  verification: {
+    google: "wglv9l5OQthChd2XJnDeqyKO-NnD9DhFzrm8xg9zrUg",
+  },
 };
 
 export default function RootLayout({
